@@ -1,0 +1,11 @@
+# Programa: Matriz 5x5 
+
+# Crear matriz 5x5 
+matriz = [[(i * 5) + j + 1 for j in range(5)] for i in range(5)]
+
+# Mostrar la matriz en forma de tabla
+print("Matriz 5x5 con números del 1 al 25:")
+for i in range(5):
+    for j in range(5):
+        print(matriz[i][j], end="\t")  # \t para separar columnas
+    print()  # salto de línea al terminar cada fila
